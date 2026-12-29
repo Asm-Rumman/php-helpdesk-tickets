@@ -1,0 +1,6 @@
+[
+    {"id": 1, "title": "Office printer jams on double-sided pages", "requester": "Rina", "priority": "high", "status": "open", "created_at": "2026-01-05T04:00:00Z", "updated_at": "2026-01-05T04:00:00Z", "assignee": null, "notes": []},
+    {"id": 2, "title": "Cannot connect to VPN from home", "requester": "Sara", "priority": "urgent", "status": "in_progress", "created_at": "2026-01-05T05:30:00Z", "updated_at": "2026-01-05T06:10:00Z", "assignee": "Karim", "notes": ["Token was expired, issuing a new one"]},
+    {"id": 3, "title": "Install a PDF editor on the finance laptop", "requester": "Tariq", "priority": "low", "status": "resolved", "created_at": "2026-01-04T08:00:00Z", "updated_at": "2026-01-04T09:15:00Z", "assignee": "Karim", "notes": ["Installed and licence checked"]},
+    {"id": 4, "title": "Wi-Fi is slow in the training room", "requester": "Nusrat", "priority": "normal", "status": "open", "created_at": "2026-01-05T07:00:00Z", "updated_at": "2026-01-05T07:00:00Z", "assignee": null, "notes": []}
+]
