@@ -1,0 +1,18 @@
+{
+    "name": "asm-rumman/php-helpdesk-tickets",
+    "description": "A small command-line helpdesk ticket manager written in plain PHP 8.1+ with JSON storage and a dependency-free test runner.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Helpdesk\\": "src/"
+        }
+    },
+    "bin": ["bin/helpdesk"],
+    "scripts": {
+        "test": "php run-tests.php"
+    }
+}
