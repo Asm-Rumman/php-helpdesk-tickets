@@ -1,0 +1,13 @@
+#!/usr/bin/env php
+<?php
+declare(strict_types=1);
+
+require __DIR__ . '/../src/Autoload.php';
+
+use Helpdesk\Cli;
+use Helpdesk\TicketRepository;
+use Helpdesk\TicketService;
+
+$file = getenv('HELPDESK_FILE') ?: __DIR__ . '/../data/tickets.json';
+$cli = new Cli(new TicketService(new TicketRepository($file)));
+exit($cli->run(array_slice($argv, 1)));
