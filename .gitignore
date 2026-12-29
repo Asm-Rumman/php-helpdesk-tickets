@@ -1,0 +1,4 @@
+vendor/
+data/tickets.json
+*.log
+.DS_Store
